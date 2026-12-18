@@ -1,0 +1,41 @@
+{
+  "capacity_min": 300,
+  "target_food_cost_pct": 30,
+  "items": [
+    {
+      "name": "Smash burger",
+      "price": 28,
+      "cost": 9.5,
+      "prep_min": 6,
+      "expected_sales": 60
+    },
+    {
+      "name": "Coxinha (2 pc)",
+      "price": 14,
+      "cost": 3.2,
+      "prep_min": 3,
+      "expected_sales": 80
+    },
+    {
+      "name": "Açaí bowl",
+      "price": 22,
+      "cost": 8.8,
+      "prep_min": 4,
+      "expected_sales": 45
+    },
+    {
+      "name": "Loaded fries",
+      "price": 24,
+      "cost": 10.5,
+      "prep_min": 8,
+      "expected_sales": 35
+    },
+    {
+      "name": "Lemonade 500ml",
+      "price": 10,
+      "cost": 1.8,
+      "prep_min": 2,
+      "expected_sales": 70
+    }
+  ]
+}
